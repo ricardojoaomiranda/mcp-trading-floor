@@ -1,4 +1,3 @@
-cat > README.md << 'README_EOF'
 # 🏦 MCP Trading Floor
 
 Um "piso de negociação" simulado onde **4 agentes de IA autónomos** gerem cada um uma carteira de ações de 10 000 $. Cada trader tem a sua própria estratégia de investimento, pesquisa o mercado na web, guarda memória entre sessões e compra/vende ações — tudo através de ferramentas expostas pelo **Model Context Protocol (MCP)**.

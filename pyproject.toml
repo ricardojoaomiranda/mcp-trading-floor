@@ -1,0 +1,19 @@
+[project]
+name = "mcp-trading-floor"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.165.0",
+    "gradio>=6.33.0",
+    "ipykernel>=7.4.0",
+    "massive>=2.12.1",
+    "mcp>=2.3.0",
+    "openai>=3.62.2",
+    "openai-agents>=0.26.2",
+    "pandas>=3.1.2",
+    "plotly>=7.2.0",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+    "uvicorn>=0.55.0",
+]
